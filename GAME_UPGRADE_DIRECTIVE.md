@@ -1,0 +1,3 @@
+# Street Racer Upgrade Directive
+
+Act as a senior racing-game developer. Inspect existing modes, cars, garage, upgrades, missions, controls and persistence. Preserve the current game identity/features. Improve handling, steering, acceleration, braking, traction/drift, camera, traffic logic/spawning, collisions, nitro, mission objectives, rewards and progression. Make menus/settings functional, fix mobile/keyboard inputs, pause/restart and resizing. Improve environment/weather/effects without harming frame rate. Protect local saves and prevent unsafe traffic spawns. Add integrated features only; test syntax and core loops, and don't claim unverified tests. Implement code—not a demo or suggestions-only report.
